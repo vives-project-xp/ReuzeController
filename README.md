@@ -16,3 +16,7 @@ We reprinted the buttons because, the pevious printed parts were very badly prin
 ### electronics
 The original controller used a nucleo board with an pcb with a bluetooth model connected to it. Since the code for this project was not documented and we couldn't find it anywhere nor distract it from the board. We decided to get rid of the nucleo and the Bluetooth module and recplate it with a ESP32-C3-DevkitC-02  with build in bluetooth. We did however reuse the pcb for the connections of the IR-sensors. 
 
+
+<img width="765" height="602" alt="image" src="https://github.com/user-attachments/assets/49062e5f-1d2d-40e3-a90c-ff7c08d12ffb" />
+
+
