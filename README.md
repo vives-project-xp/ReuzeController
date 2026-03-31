@@ -14,9 +14,14 @@ It has 10 buttons and can be used via bluetooth. The buttons work with a IR sens
 We reprinted the buttons because, the pevious printed parts were very badly printed wit rough edges. We remade the buttons in fusion 360. The buttons are now cleaner and smoother this improves the use because the buttons don't have rough edges that scrape the side of the buttons. For the D-pad we remade the button holder and the d-pad. The holder is now correctly printed with the mounds for the IR-sensors printed to the base (this was previously printed apart and glued to the base). The start and slect buttons are still the same as the original.
 
 ### electronics
-The original controller used a nucleo board with an pcb with a bluetooth model connected to it. Since the code for this project was not documented and we couldn't find it anywhere nor distract it from the board. We decided to get rid of the nucleo and the Bluetooth module and recplate it with a ESP32-C3-DevkitC-02  with build in bluetooth. We did however reuse the pcb for the connections of the IR-sensors. 
+The original controller used a nucleo board with an pcb with a bluetooth model connected to it. Since the code for this project was not documented and we couldn't find it anywhere nor distract it from the board. We decided to get rid of the nucleo and the Bluetooth module and recplate it with a ESP32-C3-DevkitC-02  with build in bluetooth. We did however reuse the pcb for the connections of the IR-sensors. To connect the old pcb that was designed for a nucleobaord, we designed a pcb that holds the esp and connects the corrects I/O and powerpins to the pcb.
 
 
-<img width="765" height="602" alt="image" src="https://github.com/user-attachments/assets/49062e5f-1d2d-40e3-a90c-ff7c08d12ffb" />
+<img width="425" height="340" alt="image" src="https://github.com/user-attachments/assets/66f79432-92d4-4dbc-a6c6-75aff029199e" />
+
+
+
+
+
 
 
