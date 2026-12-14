@@ -1,0 +1,110 @@
+{
+    // Gebruik: Ctrl+Shift+P -> "Tasks: Run Task" -> kies een taak.
+    // Bij bouwen/uploaden kies je welke sketch, en bij uploaden welke COM-poort.
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Arduino: Bouwen",
+            "type": "shell",
+            "command": "C:\\Program Files\\Arduino CLI\\arduino-cli.exe",
+            "args": [
+                "compile",
+                "--fqbn", "arduino:mbed_nano:nano33ble",
+                "arduino/${input:sketch}"
+            ],
+            "options": { "cwd": "${workspaceFolder}" },
+            "problemMatcher": {
+                "owner": "arduino",
+                "pattern": {
+                    "regexp": "^(.*):(\\d+):(\\d+):\\s+(warning|error|note):\\s+(.*)$",
+                    "file": 1, "line": 2, "column": 3, "severity": 4, "message": 5
+                }
+            },
+            "group": { "kind": "build", "isDefault": true }
+        },
+        {
+            "label": "Arduino: Bouwen & Uploaden",
+            "type": "shell",
+            "command": "C:\\Program Files\\Arduino CLI\\arduino-cli.exe",
+            "args": [
+                "compile",
+                "--fqbn", "arduino:mbed_nano:nano33ble",
+                "--upload",
+                "--port", "${input:poort}",
+                "arduino/${input:sketch}"
+            ],
+            "options": { "cwd": "${workspaceFolder}" },
+            "problemMatcher": {
+                "owner": "arduino",
+                "pattern": {
+                    "regexp": "^(.*):(\\d+):(\\d+):\\s+(warning|error|note):\\s+(.*)$",
+                    "file": 1, "line": 2, "column": 3, "severity": 4, "message": 5
+                }
+            },
+            "group": "build"
+        },
+        {
+            "label": "Arduino: Serial monitor",
+            "type": "shell",
+            "command": "C:\\Program Files\\Arduino CLI\\arduino-cli.exe",
+            "args": [
+                "monitor",
+                "--port", "${input:poort}",
+                "--config", "baudrate=115200"
+            ],
+            "isBackground": true,
+            "problemMatcher": []
+        },
+        {
+            "label": "Arduino: Aangesloten boards tonen",
+            "type": "shell",
+            "command": "C:\\Program Files\\Arduino CLI\\arduino-cli.exe",
+            "args": [ "board", "list" ],
+            "problemMatcher": []
+        },
+        {
+            "label": "Arduino: Schoon bouwen (clean)",
+            "type": "shell",
+            "command": "C:\\Program Files\\Arduino CLI\\arduino-cli.exe",
+            "args": [
+                "compile",
+                "--fqbn", "arduino:mbed_nano:nano33ble",
+                "--clean",
+                "arduino/${input:sketch}"
+            ],
+            "options": { "cwd": "${workspaceFolder}" },
+            "problemMatcher": []
+        },
+        {
+            "label": "Spel: Mega Arcade starten",
+            "type": "shell",
+            "command": "python",
+            "args": [ "spel/mega_arcade_kids.py" ],
+            "options": { "cwd": "${workspaceFolder}" },
+            "problemMatcher": []
+        },
+        {
+            "label": "Spel: Controller tester starten",
+            "type": "shell",
+            "command": "python",
+            "args": [ "spel/controller_tester.py" ],
+            "options": { "cwd": "${workspaceFolder}" },
+            "problemMatcher": []
+        }
+    ],
+    "inputs": [
+        {
+            "id": "sketch",
+            "type": "pickString",
+            "description": "Welke sketch?",
+            "options": [ "master", "slave", "inputtest" ],
+            "default": "master"
+        },
+        {
+            "id": "poort",
+            "type": "promptString",
+            "description": "COM-poort (zie taak 'Aangesloten boards tonen')",
+            "default": "COM8"
+        }
+    ]
+}

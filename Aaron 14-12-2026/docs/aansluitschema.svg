@@ -1,0 +1,429 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1580" height="1330" viewBox="0 0 1580 1330" font-family="Segoe UI, Arial, sans-serif">
+<defs><marker id="pijl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e66f5"/></marker></defs>
+<rect width="1580" height="1330" fill="#ffffff"/>
+<text x="20" y="42" font-size="28" fill="#1e1e2e" text-anchor="start" font-weight="800" >Mega Controller – aansluitschema</text>
+<text x="20" y="68" font-size="15" fill="#5c5f77" text-anchor="start" font-weight="400" >Elke knop krijgt 2 draden: een gekleurde naar zijn pin en een zwarte naar GND. Geen weerstanden nodig.</text>
+<rect x="20" y="92" width="180" height="62" rx="10" fill="#303446" stroke="#5c5f77" stroke-width="2"/>
+<text x="110" y="119" font-size="18" fill="#a6e3a1" text-anchor="middle" font-weight="800" >PC</text>
+<text x="110" y="140" font-size="11" fill="#cdd6f4" text-anchor="middle" font-weight="400" >spel / controller tester</text>
+<path d="M345,164 C345,118 270,123 200,123" fill="none" stroke="#4c4f69" stroke-width="6" stroke-linecap="round"/>
+<text x="272" y="104" font-size="12" fill="#4c4f69" text-anchor="middle" font-weight="700" >USB-kabel</text>
+<path d="M1058,250 C900,105 610,105 454,250" fill="none" stroke="#1e66f5" stroke-width="3" stroke-dasharray="10 7" marker-end="url(#pijl)"/>
+<rect x="595" y="84" width="320" height="44" rx="10" fill="#e6efff" stroke="#1e66f5" stroke-width="2"/>
+<text x="755" y="103" font-size="15" fill="#1e66f5" text-anchor="middle" font-weight="800" >Bluetooth (draadloos)</text>
+<text x="755" y="121" font-size="12" fill="#1e66f5" text-anchor="middle" font-weight="400" >geen draad tussen Slave en Master!</text>
+<rect x="1060" y="84" width="210" height="52" rx="10" fill="#fff4e0" stroke="#df8e1d" stroke-width="2"/>
+<text x="1165" y="106" font-size="14" fill="#8a5a00" text-anchor="middle" font-weight="800" >Powerbank / USB-lader</text>
+<text x="1165" y="125" font-size="12" fill="#8a5a00" text-anchor="middle" font-weight="400" >alleen stroom</text>
+<line x1="1165" y1="136" x2="1165" y2="164" stroke="#4c4f69" stroke-width="6" stroke-linecap="round"/>
+<rect x="240" y="190" width="210" height="740" rx="12" fill="#1d6f8a" stroke="#0f4c5f" stroke-width="3"/>
+<rect x="319.0" y="164" width="52" height="34" rx="4" fill="#c7cad4" stroke="#6c6f85" stroke-width="2"/>
+<text x="377.0" y="185" font-size="11" fill="#4c4f69" text-anchor="start" font-weight="700" >USB-poort</text>
+<text x="345.0" y="220" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="800" >MASTER</text>
+<text x="345.0" y="238" font-size="11" fill="#d9f2fa" text-anchor="middle" font-weight="400" >Arduino Nano 33 BLE</text>
+<rect x="317.0" y="520" width="56" height="70" rx="5" fill="#232634"/>
+<text x="345.0" y="559" font-size="9" fill="#9ca0b0" text-anchor="middle" font-weight="400" >nRF52840</text>
+<rect x="263" y="243" width="14" height="14" rx="2" fill="#8fa9b3" stroke="#5f7f8a"/>
+<circle cx="270" cy="250" r="3" fill="#3b4a50"/>
+<text x="284" y="254" font-size="11" fill="#9cc9d6" text-anchor="start" font-weight="400" >D13</text>
+<rect x="413" y="243" width="14" height="14" rx="2" fill="#8fa9b3" stroke="#5f7f8a"/>
+<circle cx="420" cy="250" r="3" fill="#3b4a50"/>
+<text x="406" y="254" font-size="11" fill="#9cc9d6" text-anchor="end" font-weight="400" >D12</text>
+<rect x="263" y="289" width="14" height="14" rx="2" fill="#8fa9b3" stroke="#5f7f8a"/>
+<circle cx="270" cy="296" r="3" fill="#3b4a50"/>
+<text x="284" y="300" font-size="11" fill="#9cc9d6" text-anchor="start" font-weight="400" >3V3</text>
+<rect x="413" y="289" width="14" height="14" rx="2" fill="#8fa9b3" stroke="#5f7f8a"/>
+<circle cx="420" cy="296" r="3" fill="#3b4a50"/>
+<text x="406" y="300" font-size="11" fill="#9cc9d6" text-anchor="end" font-weight="400" >D11</text>
+<rect x="263" y="335" width="14" height="14" rx="2" fill="#8fa9b3" stroke="#5f7f8a"/>
+<circle cx="270" cy="342" r="3" fill="#3b4a50"/>
+<text x="284" y="346" font-size="11" fill="#9cc9d6" text-anchor="start" font-weight="400" >AREF</text>
+<rect x="413" y="335" width="14" height="14" rx="2" fill="#8fa9b3" stroke="#5f7f8a"/>
+<circle cx="420" cy="342" r="3" fill="#3b4a50"/>
+<text x="406" y="346" font-size="11" fill="#9cc9d6" text-anchor="end" font-weight="400" >D10</text>
+<rect x="263" y="381" width="14" height="14" rx="2" fill="#8fa9b3" stroke="#5f7f8a"/>
+<circle cx="270" cy="388" r="3" fill="#3b4a50"/>
+<text x="284" y="392" font-size="11" fill="#9cc9d6" text-anchor="start" font-weight="400" >A0</text>
+<rect x="410" y="378" width="20" height="20" rx="3" fill="#f2c94c" stroke="#e11d48" stroke-width="3"/>
+<circle cx="420" cy="388" r="4" fill="#3b2f00"/>
+<text x="404" y="393" font-size="15" fill="#ffffff" text-anchor="end" font-weight="800" >D9</text>
+<rect x="263" y="427" width="14" height="14" rx="2" fill="#8fa9b3" stroke="#5f7f8a"/>
+<circle cx="270" cy="434" r="3" fill="#3b4a50"/>
+<text x="284" y="438" font-size="11" fill="#9cc9d6" text-anchor="start" font-weight="400" >A1</text>
+<rect x="410" y="424" width="20" height="20" rx="3" fill="#f2c94c" stroke="#f97316" stroke-width="3"/>
+<circle cx="420" cy="434" r="4" fill="#3b2f00"/>
+<text x="404" y="439" font-size="15" fill="#ffffff" text-anchor="end" font-weight="800" >D8</text>
+<rect x="263" y="473" width="14" height="14" rx="2" fill="#8fa9b3" stroke="#5f7f8a"/>
+<circle cx="270" cy="480" r="3" fill="#3b4a50"/>
+<text x="284" y="484" font-size="11" fill="#9cc9d6" text-anchor="start" font-weight="400" >A2</text>
+<rect x="410" y="470" width="20" height="20" rx="3" fill="#f2c94c" stroke="#d4a106" stroke-width="3"/>
+<circle cx="420" cy="480" r="4" fill="#3b2f00"/>
+<text x="404" y="485" font-size="15" fill="#ffffff" text-anchor="end" font-weight="800" >D7</text>
+<rect x="263" y="519" width="14" height="14" rx="2" fill="#8fa9b3" stroke="#5f7f8a"/>
+<circle cx="270" cy="526" r="3" fill="#3b4a50"/>
+<text x="284" y="530" font-size="11" fill="#9cc9d6" text-anchor="start" font-weight="400" >A3</text>
+<rect x="410" y="516" width="20" height="20" rx="3" fill="#f2c94c" stroke="#16a34a" stroke-width="3"/>
+<circle cx="420" cy="526" r="4" fill="#3b2f00"/>
+<text x="404" y="531" font-size="15" fill="#ffffff" text-anchor="end" font-weight="800" >D6</text>
+<rect x="263" y="565" width="14" height="14" rx="2" fill="#8fa9b3" stroke="#5f7f8a"/>
+<circle cx="270" cy="572" r="3" fill="#3b4a50"/>
+<text x="284" y="576" font-size="11" fill="#9cc9d6" text-anchor="start" font-weight="400" >A4</text>
+<rect x="410" y="562" width="20" height="20" rx="3" fill="#f2c94c" stroke="#0d9488" stroke-width="3"/>
+<circle cx="420" cy="572" r="4" fill="#3b2f00"/>
+<text x="404" y="577" font-size="15" fill="#ffffff" text-anchor="end" font-weight="800" >D5</text>
+<rect x="263" y="611" width="14" height="14" rx="2" fill="#8fa9b3" stroke="#5f7f8a"/>
+<circle cx="270" cy="618" r="3" fill="#3b4a50"/>
+<text x="284" y="622" font-size="11" fill="#9cc9d6" text-anchor="start" font-weight="400" >A5</text>
+<rect x="410" y="608" width="20" height="20" rx="3" fill="#f2c94c" stroke="#2563eb" stroke-width="3"/>
+<circle cx="420" cy="618" r="4" fill="#3b2f00"/>
+<text x="404" y="623" font-size="15" fill="#ffffff" text-anchor="end" font-weight="800" >D4</text>
+<rect x="263" y="657" width="14" height="14" rx="2" fill="#8fa9b3" stroke="#5f7f8a"/>
+<circle cx="270" cy="664" r="3" fill="#3b4a50"/>
+<text x="284" y="668" font-size="11" fill="#9cc9d6" text-anchor="start" font-weight="400" >A6</text>
+<rect x="410" y="654" width="20" height="20" rx="3" fill="#f2c94c" stroke="#6366f1" stroke-width="3"/>
+<circle cx="420" cy="664" r="4" fill="#3b2f00"/>
+<text x="404" y="669" font-size="15" fill="#ffffff" text-anchor="end" font-weight="800" >D3</text>
+<rect x="263" y="703" width="14" height="14" rx="2" fill="#8fa9b3" stroke="#5f7f8a"/>
+<circle cx="270" cy="710" r="3" fill="#3b4a50"/>
+<text x="284" y="714" font-size="11" fill="#9cc9d6" text-anchor="start" font-weight="400" >A7</text>
+<rect x="410" y="700" width="20" height="20" rx="3" fill="#f2c94c" stroke="#9333ea" stroke-width="3"/>
+<circle cx="420" cy="710" r="4" fill="#3b2f00"/>
+<text x="404" y="715" font-size="15" fill="#ffffff" text-anchor="end" font-weight="800" >D2</text>
+<rect x="263" y="749" width="14" height="14" rx="2" fill="#8fa9b3" stroke="#5f7f8a"/>
+<circle cx="270" cy="756" r="3" fill="#3b4a50"/>
+<text x="284" y="760" font-size="11" fill="#9cc9d6" text-anchor="start" font-weight="400" >+5V</text>
+<rect x="410" y="746" width="20" height="20" rx="3" fill="#f2c94c" stroke="#111827" stroke-width="3"/>
+<circle cx="420" cy="756" r="4" fill="#3b2f00"/>
+<text x="404" y="761" font-size="15" fill="#ffffff" text-anchor="end" font-weight="800" >GND</text>
+<rect x="263" y="795" width="14" height="14" rx="2" fill="#8fa9b3" stroke="#5f7f8a"/>
+<circle cx="270" cy="802" r="3" fill="#3b4a50"/>
+<text x="284" y="806" font-size="11" fill="#9cc9d6" text-anchor="start" font-weight="400" >RST</text>
+<rect x="413" y="795" width="14" height="14" rx="2" fill="#8fa9b3" stroke="#5f7f8a"/>
+<circle cx="420" cy="802" r="3" fill="#3b4a50"/>
+<text x="406" y="806" font-size="11" fill="#9cc9d6" text-anchor="end" font-weight="400" >RST</text>
+<rect x="263" y="841" width="14" height="14" rx="2" fill="#8fa9b3" stroke="#5f7f8a"/>
+<circle cx="270" cy="848" r="3" fill="#3b4a50"/>
+<text x="284" y="852" font-size="11" fill="#9cc9d6" text-anchor="start" font-weight="400" >GND</text>
+<rect x="413" y="841" width="14" height="14" rx="2" fill="#8fa9b3" stroke="#5f7f8a"/>
+<circle cx="420" cy="848" r="3" fill="#3b4a50"/>
+<text x="406" y="852" font-size="11" fill="#9cc9d6" text-anchor="end" font-weight="400" >RX0</text>
+<rect x="263" y="887" width="14" height="14" rx="2" fill="#8fa9b3" stroke="#5f7f8a"/>
+<circle cx="270" cy="894" r="3" fill="#3b4a50"/>
+<text x="284" y="898" font-size="11" fill="#9cc9d6" text-anchor="start" font-weight="400" >VIN</text>
+<rect x="413" y="887" width="14" height="14" rx="2" fill="#8fa9b3" stroke="#5f7f8a"/>
+<circle cx="420" cy="894" r="3" fill="#3b4a50"/>
+<text x="406" y="898" font-size="11" fill="#9cc9d6" text-anchor="end" font-weight="400" >TX1</text>
+<line x1="430" y1="388" x2="680" y2="388" stroke="#e11d48" stroke-width="5" stroke-linecap="round"/>
+<rect x="480.0" y="376" width="150" height="24" rx="12" fill="#e11d48" stroke="#ffffff" stroke-width="2"/>
+<text x="555" y="393" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >D9 → X</text>
+<line x1="680" y1="388" x2="694" y2="388" stroke="#6b7280" stroke-width="3"/>
+<rect x="694" y="370" width="80" height="36" rx="8" fill="#374151" stroke="#111827" stroke-width="2"/>
+<circle cx="734.0" cy="388" r="15" fill="#e11d48" stroke="#ffffff" stroke-width="2"/>
+<text x="734.0" y="393" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="800" >X</text>
+<line x1="774" y1="388" x2="788" y2="388" stroke="#6b7280" stroke-width="3"/>
+<circle cx="680" cy="388" r="5" fill="#ffffff" stroke="#111827" stroke-width="2"/>
+<circle cx="788" cy="388" r="5" fill="#ffffff" stroke="#111827" stroke-width="2"/>
+<line x1="788" y1="388" x2="900" y2="388" stroke="#111827" stroke-width="4"/>
+<circle cx="900" cy="388" r="5" fill="#111827"/>
+<line x1="430" y1="434" x2="680" y2="434" stroke="#f97316" stroke-width="5" stroke-linecap="round"/>
+<rect x="480.0" y="422" width="150" height="24" rx="12" fill="#f97316" stroke="#ffffff" stroke-width="2"/>
+<text x="555" y="439" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >D8 → Y</text>
+<line x1="680" y1="434" x2="694" y2="434" stroke="#6b7280" stroke-width="3"/>
+<rect x="694" y="416" width="80" height="36" rx="8" fill="#374151" stroke="#111827" stroke-width="2"/>
+<circle cx="734.0" cy="434" r="15" fill="#f97316" stroke="#ffffff" stroke-width="2"/>
+<text x="734.0" y="439" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="800" >Y</text>
+<line x1="774" y1="434" x2="788" y2="434" stroke="#6b7280" stroke-width="3"/>
+<circle cx="680" cy="434" r="5" fill="#ffffff" stroke="#111827" stroke-width="2"/>
+<circle cx="788" cy="434" r="5" fill="#ffffff" stroke="#111827" stroke-width="2"/>
+<line x1="788" y1="434" x2="900" y2="434" stroke="#111827" stroke-width="4"/>
+<circle cx="900" cy="434" r="5" fill="#111827"/>
+<line x1="430" y1="480" x2="680" y2="480" stroke="#d4a106" stroke-width="5" stroke-linecap="round"/>
+<rect x="480.0" y="468" width="150" height="24" rx="12" fill="#d4a106" stroke="#ffffff" stroke-width="2"/>
+<text x="555" y="485" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >D7 → A</text>
+<line x1="680" y1="480" x2="694" y2="480" stroke="#6b7280" stroke-width="3"/>
+<rect x="694" y="462" width="80" height="36" rx="8" fill="#374151" stroke="#111827" stroke-width="2"/>
+<circle cx="734.0" cy="480" r="15" fill="#d4a106" stroke="#ffffff" stroke-width="2"/>
+<text x="734.0" y="485" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="800" >A</text>
+<line x1="774" y1="480" x2="788" y2="480" stroke="#6b7280" stroke-width="3"/>
+<circle cx="680" cy="480" r="5" fill="#ffffff" stroke="#111827" stroke-width="2"/>
+<circle cx="788" cy="480" r="5" fill="#ffffff" stroke="#111827" stroke-width="2"/>
+<line x1="788" y1="480" x2="900" y2="480" stroke="#111827" stroke-width="4"/>
+<circle cx="900" cy="480" r="5" fill="#111827"/>
+<line x1="430" y1="526" x2="680" y2="526" stroke="#16a34a" stroke-width="5" stroke-linecap="round"/>
+<rect x="480.0" y="514" width="150" height="24" rx="12" fill="#16a34a" stroke="#ffffff" stroke-width="2"/>
+<text x="555" y="531" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >D6 → B</text>
+<line x1="680" y1="526" x2="694" y2="526" stroke="#6b7280" stroke-width="3"/>
+<rect x="694" y="508" width="80" height="36" rx="8" fill="#374151" stroke="#111827" stroke-width="2"/>
+<circle cx="734.0" cy="526" r="15" fill="#16a34a" stroke="#ffffff" stroke-width="2"/>
+<text x="734.0" y="531" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="800" >B</text>
+<line x1="774" y1="526" x2="788" y2="526" stroke="#6b7280" stroke-width="3"/>
+<circle cx="680" cy="526" r="5" fill="#ffffff" stroke="#111827" stroke-width="2"/>
+<circle cx="788" cy="526" r="5" fill="#ffffff" stroke="#111827" stroke-width="2"/>
+<line x1="788" y1="526" x2="900" y2="526" stroke="#111827" stroke-width="4"/>
+<circle cx="900" cy="526" r="5" fill="#111827"/>
+<line x1="430" y1="572" x2="680" y2="572" stroke="#0d9488" stroke-width="5" stroke-linecap="round"/>
+<rect x="480.0" y="560" width="150" height="24" rx="12" fill="#0d9488" stroke="#ffffff" stroke-width="2"/>
+<text x="555" y="577" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >D5 → RECHTS</text>
+<line x1="680" y1="572" x2="694" y2="572" stroke="#6b7280" stroke-width="3"/>
+<rect x="694" y="554" width="80" height="36" rx="8" fill="#374151" stroke="#111827" stroke-width="2"/>
+<circle cx="734.0" cy="572" r="15" fill="#0d9488" stroke="#ffffff" stroke-width="2"/>
+<text x="734.0" y="577" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="800" >▶</text>
+<line x1="774" y1="572" x2="788" y2="572" stroke="#6b7280" stroke-width="3"/>
+<circle cx="680" cy="572" r="5" fill="#ffffff" stroke="#111827" stroke-width="2"/>
+<circle cx="788" cy="572" r="5" fill="#ffffff" stroke="#111827" stroke-width="2"/>
+<line x1="788" y1="572" x2="900" y2="572" stroke="#111827" stroke-width="4"/>
+<circle cx="900" cy="572" r="5" fill="#111827"/>
+<line x1="430" y1="618" x2="680" y2="618" stroke="#2563eb" stroke-width="5" stroke-linecap="round"/>
+<rect x="480.0" y="606" width="150" height="24" rx="12" fill="#2563eb" stroke="#ffffff" stroke-width="2"/>
+<text x="555" y="623" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >D4 → OMHOOG</text>
+<line x1="680" y1="618" x2="694" y2="618" stroke="#6b7280" stroke-width="3"/>
+<rect x="694" y="600" width="80" height="36" rx="8" fill="#374151" stroke="#111827" stroke-width="2"/>
+<circle cx="734.0" cy="618" r="15" fill="#2563eb" stroke="#ffffff" stroke-width="2"/>
+<text x="734.0" y="623" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="800" >▲</text>
+<line x1="774" y1="618" x2="788" y2="618" stroke="#6b7280" stroke-width="3"/>
+<circle cx="680" cy="618" r="5" fill="#ffffff" stroke="#111827" stroke-width="2"/>
+<circle cx="788" cy="618" r="5" fill="#ffffff" stroke="#111827" stroke-width="2"/>
+<line x1="788" y1="618" x2="900" y2="618" stroke="#111827" stroke-width="4"/>
+<circle cx="900" cy="618" r="5" fill="#111827"/>
+<line x1="430" y1="664" x2="680" y2="664" stroke="#6366f1" stroke-width="5" stroke-linecap="round"/>
+<rect x="480.0" y="652" width="150" height="24" rx="12" fill="#6366f1" stroke="#ffffff" stroke-width="2"/>
+<text x="555" y="669" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >D3 → LINKS</text>
+<line x1="680" y1="664" x2="694" y2="664" stroke="#6b7280" stroke-width="3"/>
+<rect x="694" y="646" width="80" height="36" rx="8" fill="#374151" stroke="#111827" stroke-width="2"/>
+<circle cx="734.0" cy="664" r="15" fill="#6366f1" stroke="#ffffff" stroke-width="2"/>
+<text x="734.0" y="669" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="800" >◀</text>
+<line x1="774" y1="664" x2="788" y2="664" stroke="#6b7280" stroke-width="3"/>
+<circle cx="680" cy="664" r="5" fill="#ffffff" stroke="#111827" stroke-width="2"/>
+<circle cx="788" cy="664" r="5" fill="#ffffff" stroke="#111827" stroke-width="2"/>
+<line x1="788" y1="664" x2="900" y2="664" stroke="#111827" stroke-width="4"/>
+<circle cx="900" cy="664" r="5" fill="#111827"/>
+<line x1="430" y1="710" x2="680" y2="710" stroke="#9333ea" stroke-width="5" stroke-linecap="round"/>
+<rect x="480.0" y="698" width="150" height="24" rx="12" fill="#9333ea" stroke="#ffffff" stroke-width="2"/>
+<text x="555" y="715" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >D2 → OMLAAG</text>
+<line x1="680" y1="710" x2="694" y2="710" stroke="#6b7280" stroke-width="3"/>
+<rect x="694" y="692" width="80" height="36" rx="8" fill="#374151" stroke="#111827" stroke-width="2"/>
+<circle cx="734.0" cy="710" r="15" fill="#9333ea" stroke="#ffffff" stroke-width="2"/>
+<text x="734.0" y="715" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="800" >▼</text>
+<line x1="774" y1="710" x2="788" y2="710" stroke="#6b7280" stroke-width="3"/>
+<circle cx="680" cy="710" r="5" fill="#ffffff" stroke="#111827" stroke-width="2"/>
+<circle cx="788" cy="710" r="5" fill="#ffffff" stroke="#111827" stroke-width="2"/>
+<line x1="788" y1="710" x2="900" y2="710" stroke="#111827" stroke-width="4"/>
+<circle cx="900" cy="710" r="5" fill="#111827"/>
+<line x1="900" y1="374" x2="900" y2="756" stroke="#111827" stroke-width="6" stroke-linecap="round"/>
+<line x1="430" y1="756" x2="900" y2="756" stroke="#111827" stroke-width="5" stroke-linecap="round"/>
+<circle cx="900" cy="756" r="6" fill="#111827"/>
+<rect x="480.0" y="744" width="150" height="24" rx="12" fill="#111827" stroke="#ffffff" stroke-width="2"/>
+<text x="555" y="761" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >GND → GND-lijn</text>
+<text x="900" y="366" font-size="13" fill="#111827" text-anchor="middle" font-weight="800" >GND-lijn</text>
+<text x="918" y="572.0" font-size="12" fill="#4c4f69" text-anchor="middle" font-weight="400" transform="rotate(90 918 572.0)">alle zwarte draden komen hier samen</text>
+<text x="345" y="958" font-size="12" fill="#4c4f69" text-anchor="middle" font-weight="400" >Bovenkant van de Nano, USB-poort boven.</text>
+<text x="345" y="975" font-size="12" fill="#4c4f69" text-anchor="middle" font-weight="400" >Zoek de rij met D2 … D12 (staat op de print).</text>
+<rect x="1060" y="190" width="210" height="740" rx="12" fill="#1d6f8a" stroke="#0f4c5f" stroke-width="3"/>
+<rect x="1139.0" y="164" width="52" height="34" rx="4" fill="#c7cad4" stroke="#6c6f85" stroke-width="2"/>
+<text x="1197.0" y="185" font-size="11" fill="#4c4f69" text-anchor="start" font-weight="700" >USB-poort</text>
+<text x="1165.0" y="220" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="800" >SLAVE</text>
+<text x="1165.0" y="238" font-size="11" fill="#d9f2fa" text-anchor="middle" font-weight="400" >Arduino Nano 33 BLE</text>
+<rect x="1137.0" y="520" width="56" height="70" rx="5" fill="#232634"/>
+<text x="1165.0" y="559" font-size="9" fill="#9ca0b0" text-anchor="middle" font-weight="400" >nRF52840</text>
+<rect x="1083" y="243" width="14" height="14" rx="2" fill="#8fa9b3" stroke="#5f7f8a"/>
+<circle cx="1090" cy="250" r="3" fill="#3b4a50"/>
+<text x="1104" y="254" font-size="11" fill="#9cc9d6" text-anchor="start" font-weight="400" >D13</text>
+<rect x="1233" y="243" width="14" height="14" rx="2" fill="#8fa9b3" stroke="#5f7f8a"/>
+<circle cx="1240" cy="250" r="3" fill="#3b4a50"/>
+<text x="1226" y="254" font-size="11" fill="#9cc9d6" text-anchor="end" font-weight="400" >D12</text>
+<rect x="1083" y="289" width="14" height="14" rx="2" fill="#8fa9b3" stroke="#5f7f8a"/>
+<circle cx="1090" cy="296" r="3" fill="#3b4a50"/>
+<text x="1104" y="300" font-size="11" fill="#9cc9d6" text-anchor="start" font-weight="400" >3V3</text>
+<rect x="1233" y="289" width="14" height="14" rx="2" fill="#8fa9b3" stroke="#5f7f8a"/>
+<circle cx="1240" cy="296" r="3" fill="#3b4a50"/>
+<text x="1226" y="300" font-size="11" fill="#9cc9d6" text-anchor="end" font-weight="400" >D11</text>
+<rect x="1083" y="335" width="14" height="14" rx="2" fill="#8fa9b3" stroke="#5f7f8a"/>
+<circle cx="1090" cy="342" r="3" fill="#3b4a50"/>
+<text x="1104" y="346" font-size="11" fill="#9cc9d6" text-anchor="start" font-weight="400" >AREF</text>
+<rect x="1233" y="335" width="14" height="14" rx="2" fill="#8fa9b3" stroke="#5f7f8a"/>
+<circle cx="1240" cy="342" r="3" fill="#3b4a50"/>
+<text x="1226" y="346" font-size="11" fill="#9cc9d6" text-anchor="end" font-weight="400" >D10</text>
+<rect x="1083" y="381" width="14" height="14" rx="2" fill="#8fa9b3" stroke="#5f7f8a"/>
+<circle cx="1090" cy="388" r="3" fill="#3b4a50"/>
+<text x="1104" y="392" font-size="11" fill="#9cc9d6" text-anchor="start" font-weight="400" >A0</text>
+<rect x="1233" y="381" width="14" height="14" rx="2" fill="#8fa9b3" stroke="#5f7f8a"/>
+<circle cx="1240" cy="388" r="3" fill="#3b4a50"/>
+<text x="1226" y="392" font-size="11" fill="#9cc9d6" text-anchor="end" font-weight="400" >D9</text>
+<rect x="1083" y="427" width="14" height="14" rx="2" fill="#8fa9b3" stroke="#5f7f8a"/>
+<circle cx="1090" cy="434" r="3" fill="#3b4a50"/>
+<text x="1104" y="438" font-size="11" fill="#9cc9d6" text-anchor="start" font-weight="400" >A1</text>
+<rect x="1233" y="427" width="14" height="14" rx="2" fill="#8fa9b3" stroke="#5f7f8a"/>
+<circle cx="1240" cy="434" r="3" fill="#3b4a50"/>
+<text x="1226" y="438" font-size="11" fill="#9cc9d6" text-anchor="end" font-weight="400" >D8</text>
+<rect x="1083" y="473" width="14" height="14" rx="2" fill="#8fa9b3" stroke="#5f7f8a"/>
+<circle cx="1090" cy="480" r="3" fill="#3b4a50"/>
+<text x="1104" y="484" font-size="11" fill="#9cc9d6" text-anchor="start" font-weight="400" >A2</text>
+<rect x="1233" y="473" width="14" height="14" rx="2" fill="#8fa9b3" stroke="#5f7f8a"/>
+<circle cx="1240" cy="480" r="3" fill="#3b4a50"/>
+<text x="1226" y="484" font-size="11" fill="#9cc9d6" text-anchor="end" font-weight="400" >D7</text>
+<rect x="1083" y="519" width="14" height="14" rx="2" fill="#8fa9b3" stroke="#5f7f8a"/>
+<circle cx="1090" cy="526" r="3" fill="#3b4a50"/>
+<text x="1104" y="530" font-size="11" fill="#9cc9d6" text-anchor="start" font-weight="400" >A3</text>
+<rect x="1233" y="519" width="14" height="14" rx="2" fill="#8fa9b3" stroke="#5f7f8a"/>
+<circle cx="1240" cy="526" r="3" fill="#3b4a50"/>
+<text x="1226" y="530" font-size="11" fill="#9cc9d6" text-anchor="end" font-weight="400" >D6</text>
+<rect x="1083" y="565" width="14" height="14" rx="2" fill="#8fa9b3" stroke="#5f7f8a"/>
+<circle cx="1090" cy="572" r="3" fill="#3b4a50"/>
+<text x="1104" y="576" font-size="11" fill="#9cc9d6" text-anchor="start" font-weight="400" >A4</text>
+<rect x="1233" y="565" width="14" height="14" rx="2" fill="#8fa9b3" stroke="#5f7f8a"/>
+<circle cx="1240" cy="572" r="3" fill="#3b4a50"/>
+<text x="1226" y="576" font-size="11" fill="#9cc9d6" text-anchor="end" font-weight="400" >D5</text>
+<rect x="1083" y="611" width="14" height="14" rx="2" fill="#8fa9b3" stroke="#5f7f8a"/>
+<circle cx="1090" cy="618" r="3" fill="#3b4a50"/>
+<text x="1104" y="622" font-size="11" fill="#9cc9d6" text-anchor="start" font-weight="400" >A5</text>
+<rect x="1233" y="611" width="14" height="14" rx="2" fill="#8fa9b3" stroke="#5f7f8a"/>
+<circle cx="1240" cy="618" r="3" fill="#3b4a50"/>
+<text x="1226" y="622" font-size="11" fill="#9cc9d6" text-anchor="end" font-weight="400" >D4</text>
+<rect x="1083" y="657" width="14" height="14" rx="2" fill="#8fa9b3" stroke="#5f7f8a"/>
+<circle cx="1090" cy="664" r="3" fill="#3b4a50"/>
+<text x="1104" y="668" font-size="11" fill="#9cc9d6" text-anchor="start" font-weight="400" >A6</text>
+<rect x="1230" y="654" width="20" height="20" rx="3" fill="#f2c94c" stroke="#db2777" stroke-width="3"/>
+<circle cx="1240" cy="664" r="4" fill="#3b2f00"/>
+<text x="1224" y="669" font-size="15" fill="#ffffff" text-anchor="end" font-weight="800" >D3</text>
+<rect x="1083" y="703" width="14" height="14" rx="2" fill="#8fa9b3" stroke="#5f7f8a"/>
+<circle cx="1090" cy="710" r="3" fill="#3b4a50"/>
+<text x="1104" y="714" font-size="11" fill="#9cc9d6" text-anchor="start" font-weight="400" >A7</text>
+<rect x="1230" y="700" width="20" height="20" rx="3" fill="#f2c94c" stroke="#dc2626" stroke-width="3"/>
+<circle cx="1240" cy="710" r="4" fill="#3b2f00"/>
+<text x="1224" y="715" font-size="15" fill="#ffffff" text-anchor="end" font-weight="800" >D2</text>
+<rect x="1083" y="749" width="14" height="14" rx="2" fill="#8fa9b3" stroke="#5f7f8a"/>
+<circle cx="1090" cy="756" r="3" fill="#3b4a50"/>
+<text x="1104" y="760" font-size="11" fill="#9cc9d6" text-anchor="start" font-weight="400" >+5V</text>
+<rect x="1230" y="746" width="20" height="20" rx="3" fill="#f2c94c" stroke="#111827" stroke-width="3"/>
+<circle cx="1240" cy="756" r="4" fill="#3b2f00"/>
+<text x="1224" y="761" font-size="15" fill="#ffffff" text-anchor="end" font-weight="800" >GND</text>
+<rect x="1083" y="795" width="14" height="14" rx="2" fill="#8fa9b3" stroke="#5f7f8a"/>
+<circle cx="1090" cy="802" r="3" fill="#3b4a50"/>
+<text x="1104" y="806" font-size="11" fill="#9cc9d6" text-anchor="start" font-weight="400" >RST</text>
+<rect x="1233" y="795" width="14" height="14" rx="2" fill="#8fa9b3" stroke="#5f7f8a"/>
+<circle cx="1240" cy="802" r="3" fill="#3b4a50"/>
+<text x="1226" y="806" font-size="11" fill="#9cc9d6" text-anchor="end" font-weight="400" >RST</text>
+<rect x="1083" y="841" width="14" height="14" rx="2" fill="#8fa9b3" stroke="#5f7f8a"/>
+<circle cx="1090" cy="848" r="3" fill="#3b4a50"/>
+<text x="1104" y="852" font-size="11" fill="#9cc9d6" text-anchor="start" font-weight="400" >GND</text>
+<rect x="1233" y="841" width="14" height="14" rx="2" fill="#8fa9b3" stroke="#5f7f8a"/>
+<circle cx="1240" cy="848" r="3" fill="#3b4a50"/>
+<text x="1226" y="852" font-size="11" fill="#9cc9d6" text-anchor="end" font-weight="400" >RX0</text>
+<rect x="1083" y="887" width="14" height="14" rx="2" fill="#8fa9b3" stroke="#5f7f8a"/>
+<circle cx="1090" cy="894" r="3" fill="#3b4a50"/>
+<text x="1104" y="898" font-size="11" fill="#9cc9d6" text-anchor="start" font-weight="400" >VIN</text>
+<rect x="1233" y="887" width="14" height="14" rx="2" fill="#8fa9b3" stroke="#5f7f8a"/>
+<circle cx="1240" cy="894" r="3" fill="#3b4a50"/>
+<text x="1226" y="898" font-size="11" fill="#9cc9d6" text-anchor="end" font-weight="400" >TX1</text>
+<line x1="1250" y1="664" x2="1420" y2="664" stroke="#db2777" stroke-width="5" stroke-linecap="round"/>
+<rect x="1255.0" y="652" width="150" height="24" rx="12" fill="#db2777" stroke="#ffffff" stroke-width="2"/>
+<text x="1330" y="669" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >D3 → SELECT</text>
+<line x1="1420" y1="664" x2="1434" y2="664" stroke="#6b7280" stroke-width="3"/>
+<rect x="1434" y="646" width="90" height="36" rx="8" fill="#374151" stroke="#111827" stroke-width="2"/>
+<rect x="1449.0" y="652" width="60" height="24" rx="12" fill="#db2777" stroke="#ffffff" stroke-width="2"/>
+<text x="1479.0" y="668" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="800" >SELECT</text>
+<line x1="1524" y1="664" x2="1538" y2="664" stroke="#6b7280" stroke-width="3"/>
+<circle cx="1420" cy="664" r="5" fill="#ffffff" stroke="#111827" stroke-width="2"/>
+<circle cx="1538" cy="664" r="5" fill="#ffffff" stroke="#111827" stroke-width="2"/>
+<line x1="1538" y1="664" x2="1555" y2="664" stroke="#111827" stroke-width="4"/>
+<circle cx="1555" cy="664" r="5" fill="#111827"/>
+<line x1="1250" y1="710" x2="1420" y2="710" stroke="#dc2626" stroke-width="5" stroke-linecap="round"/>
+<rect x="1255.0" y="698" width="150" height="24" rx="12" fill="#dc2626" stroke="#ffffff" stroke-width="2"/>
+<text x="1330" y="715" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >D2 → START</text>
+<line x1="1420" y1="710" x2="1434" y2="710" stroke="#6b7280" stroke-width="3"/>
+<rect x="1434" y="692" width="90" height="36" rx="8" fill="#374151" stroke="#111827" stroke-width="2"/>
+<rect x="1449.0" y="698" width="60" height="24" rx="12" fill="#dc2626" stroke="#ffffff" stroke-width="2"/>
+<text x="1479.0" y="714" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="800" >START</text>
+<line x1="1524" y1="710" x2="1538" y2="710" stroke="#6b7280" stroke-width="3"/>
+<circle cx="1420" cy="710" r="5" fill="#ffffff" stroke="#111827" stroke-width="2"/>
+<circle cx="1538" cy="710" r="5" fill="#ffffff" stroke="#111827" stroke-width="2"/>
+<line x1="1538" y1="710" x2="1555" y2="710" stroke="#111827" stroke-width="4"/>
+<circle cx="1555" cy="710" r="5" fill="#111827"/>
+<line x1="1555" y1="650" x2="1555" y2="756" stroke="#111827" stroke-width="6" stroke-linecap="round"/>
+<line x1="1250" y1="756" x2="1555" y2="756" stroke="#111827" stroke-width="5" stroke-linecap="round"/>
+<circle cx="1555" cy="756" r="6" fill="#111827"/>
+<rect x="1255.0" y="744" width="150" height="24" rx="12" fill="#111827" stroke="#ffffff" stroke-width="2"/>
+<text x="1330" y="761" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >GND → GND-lijn</text>
+<text x="1570" y="642" font-size="13" fill="#111827" text-anchor="end" font-weight="800" >GND-lijn</text>
+<text x="1165" y="958" font-size="12" fill="#4c4f69" text-anchor="middle" font-weight="400" >Bovenkant van de Nano, USB-poort boven.</text>
+<text x="1165" y="975" font-size="12" fill="#4c4f69" text-anchor="middle" font-weight="400" >Zoek de rij met D2 … D12 (staat op de print).</text>
+<rect x="1295" y="250" width="270" height="170" rx="12" fill="#fff8ec" stroke="#8a5a00" stroke-width="2"/>
+<text x="1311" y="278" font-size="15" fill="#8a5a00" text-anchor="start" font-weight="800" >De Slave</text>
+<text x="1311" y="304" font-size="13" fill="#1e1e2e" text-anchor="start" font-weight="400" >Heeft maar 2 knoppen:</text>
+<text x="1311" y="324" font-size="13" fill="#1e1e2e" text-anchor="start" font-weight="700" >START (D2) en SELECT (D3).</text>
+<text x="1311" y="344" font-size="13" fill="#1e1e2e" text-anchor="start" font-weight="400" >Hij praat draadloos met de</text>
+<text x="1311" y="364" font-size="13" fill="#1e1e2e" text-anchor="start" font-weight="400" >Master. Alleen stroom nodig</text>
+<text x="1311" y="384" font-size="13" fill="#1e1e2e" text-anchor="start" font-weight="400" >(powerbank of USB-lader).</text>
+<rect x="16" y="430" width="212" height="196" rx="12" fill="#f4f5f8" stroke="#9ca0b0" stroke-width="2"/>
+<text x="30" y="456" font-size="15" fill="#1e1e2e" text-anchor="start" font-weight="800" >Legenda</text>
+<rect x="30" y="472" width="20" height="20" rx="3" fill="#f2c94c" stroke="#e11d48" stroke-width="3"/>
+<text x="60" y="487" font-size="12" fill="#1e1e2e" text-anchor="start" font-weight="400" >pin die je gebruikt</text>
+<rect x="33" y="507" width="14" height="14" rx="2" fill="#8fa9b3" stroke="#5f7f8a"/>
+<text x="60" y="519" font-size="12" fill="#1e1e2e" text-anchor="start" font-weight="400" >pin: niets aansluiten</text>
+<line x1="28" y1="546" x2="52" y2="546" stroke="#2563eb" stroke-width="5" stroke-linecap="round"/>
+<text x="60" y="550" font-size="12" fill="#1e1e2e" text-anchor="start" font-weight="400" >draad naar de pin</text>
+<line x1="28" y1="576" x2="52" y2="576" stroke="#111827" stroke-width="5" stroke-linecap="round"/>
+<text x="60" y="580" font-size="12" fill="#1e1e2e" text-anchor="start" font-weight="400" >draad naar GND</text>
+<circle cx="40" cy="606" r="5" fill="#ffffff" stroke="#111827" stroke-width="2"/>
+<text x="60" y="610" font-size="12" fill="#1e1e2e" text-anchor="start" font-weight="400" >aansluiting van de knop</text>
+<rect x="20" y="1000" width="500" height="310" rx="12" fill="#f4f5f8" stroke="#9ca0b0" stroke-width="2"/>
+<text x="36" y="1030" font-size="16" fill="#1e1e2e" text-anchor="start" font-weight="800" >Arcadeknop (schakelaar met 3 lipjes)</text>
+<rect x="60" y="1070" width="210" height="70" rx="8" fill="#1f2937"/>
+<rect x="150" y="1052" width="30" height="18" rx="4" fill="#6b7280"/>
+<text x="165" y="1112" font-size="12" fill="#d1d5db" text-anchor="middle" font-weight="400" >microswitch</text>
+<rect x="86" y="1140" width="18" height="26" fill="#d1d5db" stroke="#6b7280"/>
+<text x="109" y="1162" font-size="14" fill="#1e1e2e" text-anchor="start" font-weight="800" >COM</text>
+<line x1="95" y1="1166" x2="95" y2="1226" stroke="#111827" stroke-width="5" stroke-linecap="round"/>
+<text x="95" y="1246" font-size="12" fill="#111827" text-anchor="middle" font-weight="700" >zwart → GND</text>
+<rect x="156" y="1140" width="18" height="26" fill="#d1d5db" stroke="#6b7280"/>
+<text x="179" y="1162" font-size="14" fill="#1e1e2e" text-anchor="start" font-weight="800" >NO</text>
+<line x1="165" y1="1166" x2="165" y2="1261" stroke="#2563eb" stroke-width="5" stroke-linecap="round"/>
+<text x="165" y="1281" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="700" >kleur → pin</text>
+<rect x="226" y="1140" width="18" height="26" fill="#d1d5db" stroke="#6b7280"/>
+<text x="249" y="1162" font-size="14" fill="#1e1e2e" text-anchor="start" font-weight="800" >NC</text>
+<text x="235" y="1188" font-size="12" fill="#dc2626" text-anchor="middle" font-weight="700" >niet gebruiken</text>
+<line x1="223" y1="1142" x2="247" y2="1166" stroke="#dc2626" stroke-width="3"/>
+<line x1="247" y1="1142" x2="223" y2="1166" stroke="#dc2626" stroke-width="3"/>
+<text x="300" y="1080" font-size="13" fill="#1e1e2e" text-anchor="start" font-weight="700" >Gebruik COM en NO.</text>
+<text x="300" y="1102" font-size="13" fill="#1e1e2e" text-anchor="start" font-weight="700" >NO = “normaal open”.</text>
+<text x="300" y="1124" font-size="13" fill="#1e1e2e" text-anchor="start" font-weight="400" >Op NC werkt de knop</text>
+<text x="300" y="1146" font-size="13" fill="#1e1e2e" text-anchor="start" font-weight="400" >omgekeerd: los = ingedrukt!</text>
+<text x="300" y="1168" font-size="13" fill="#1e1e2e" text-anchor="start" font-weight="400" ></text>
+<text x="300" y="1190" font-size="13" fill="#1e1e2e" text-anchor="start" font-weight="400" >Welk lipje COM is, staat</text>
+<text x="300" y="1212" font-size="13" fill="#1e1e2e" text-anchor="start" font-weight="400" >meestal klein op de schakelaar.</text>
+<rect x="540" y="1000" width="500" height="310" rx="12" fill="#f4f5f8" stroke="#9ca0b0" stroke-width="2"/>
+<text x="556" y="1030" font-size="16" fill="#1e1e2e" text-anchor="start" font-weight="800" >Kleine drukknop (4 pootjes)</text>
+<rect x="620" y="1100" width="100" height="100" rx="8" fill="#1f2937"/>
+<circle cx="670" cy="1150" r="28" fill="#4b5563" stroke="#9ca3af" stroke-width="2"/>
+<line x1="620" y1="1110" x2="720" y2="1110" stroke="#9ca3af" stroke-width="2" stroke-dasharray="4 4"/>
+<line x1="620" y1="1190" x2="720" y2="1190" stroke="#9ca3af" stroke-width="2" stroke-dasharray="4 4"/>
+<line x1="620" y1="1110" x2="598" y2="1110" stroke="#9ca3af" stroke-width="5"/>
+<line x1="720" y1="1110" x2="742" y2="1110" stroke="#9ca3af" stroke-width="5"/>
+<line x1="620" y1="1190" x2="598" y2="1190" stroke="#9ca3af" stroke-width="5"/>
+<line x1="720" y1="1190" x2="742" y2="1190" stroke="#9ca3af" stroke-width="5"/>
+<line x1="598" y1="1110" x2="598" y2="1065" stroke="#2563eb" stroke-width="5" stroke-linecap="round"/>
+<text x="598" y="1058" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="700" >kleur → pin</text>
+<line x1="742" y1="1190" x2="742" y2="1235" stroke="#111827" stroke-width="5" stroke-linecap="round"/>
+<text x="742" y="1254" font-size="12" fill="#111827" text-anchor="middle" font-weight="700" >zwart → GND</text>
+<text x="795" y="1080" font-size="13" fill="#1e1e2e" text-anchor="start" font-weight="700" >Neem 2 pootjes die SCHUIN</text>
+<text x="795" y="1102" font-size="13" fill="#1e1e2e" text-anchor="start" font-weight="700" >tegenover elkaar staan.</text>
+<text x="795" y="1124" font-size="13" fill="#1e1e2e" text-anchor="start" font-weight="400" >Dan zit het altijd goed,</text>
+<text x="795" y="1146" font-size="13" fill="#1e1e2e" text-anchor="start" font-weight="400" >hoe je de knop ook draait.</text>
+<text x="795" y="1168" font-size="13" fill="#1e1e2e" text-anchor="start" font-weight="400" ></text>
+<text x="795" y="1190" font-size="13" fill="#1e1e2e" text-anchor="start" font-weight="400" >(De pootjes naast elkaar zijn</text>
+<text x="795" y="1212" font-size="13" fill="#1e1e2e" text-anchor="start" font-weight="400" >soms binnenin al verbonden.)</text>
+<rect x="1060" y="1000" width="500" height="310" rx="12" fill="#effaf1" stroke="#16a34a" stroke-width="2"/>
+<text x="1076" y="1028" font-size="15" fill="#16a34a" text-anchor="start" font-weight="800" >Checklist</text>
+<text x="1076" y="1054" font-size="13" fill="#1e1e2e" text-anchor="start" font-weight="400" >1.  Elke knop: gekleurde draad naar zijn pin (zie hierboven).</text>
+<text x="1076" y="1076" font-size="13" fill="#1e1e2e" text-anchor="start" font-weight="400" >2.  Andere kant van elke knop: zwarte draad naar de GND-lijn.</text>
+<text x="1076" y="1098" font-size="13" fill="#1e1e2e" text-anchor="start" font-weight="400" >3.  GND-lijn naar de GND-pin, die zit direct onder D2.</text>
+<text x="1076" y="1120" font-size="13" fill="#1e1e2e" text-anchor="start" font-weight="400" >4.  Geen weerstanden nodig (de Nano doet dat zelf).</text>
+<text x="1076" y="1142" font-size="13" fill="#1e1e2e" text-anchor="start" font-weight="400" >5.  Master met een USB-kabel aan de PC.</text>
+<text x="1076" y="1164" font-size="13" fill="#1e1e2e" text-anchor="start" font-weight="400" >6.  Slave op een powerbank of USB-lader.</text>
+<text x="1076" y="1186" font-size="13" fill="#1e1e2e" text-anchor="start" font-weight="400" >7.  Start de controller tester: elke knop moet groen</text>
+<text x="1076" y="1208" font-size="13" fill="#1e1e2e" text-anchor="start" font-weight="400" >     worden als je hem indrukt.</text>
+<text x="1076" y="1230" font-size="13" fill="#1e1e2e" text-anchor="start" font-weight="400" ></text>
+<text x="1076" y="1252" font-size="13" fill="#1e1e2e" text-anchor="start" font-weight="700" >Let op: de 5V-pin van de Nano 33 BLE geeft standaard</text>
+<text x="1076" y="1274" font-size="13" fill="#1e1e2e" text-anchor="start" font-weight="700" >geen stroom. Die heb je hier ook niet nodig.</text>
+</svg>
